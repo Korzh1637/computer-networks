@@ -1,0 +1,15 @@
+python api.py						для кода
+curl "http://127.0.0.1:8000/parse"			для парсинга
+curl "http://127.0.0.1:8000/data"			для вывода json
+
+docker start db-for-quotes application-quotes
+docker exec -d application-quotes python /myapp/api.py
+sudo nginx -t
+sudo systemctl reload nginx
+curl http://localhost/data
+
+curl -L -H "X-Forwarded-For: 5.255.255.255" http://localhost/data
+curl -H "X-Forwarded-For: 8.8.8.8" http://localhost/data
+
+https://imitable-piercingly-loida.ngrok-free.dev/data
+

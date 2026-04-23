@@ -1,0 +1,11 @@
+Name,min time (msec),max time (msec),average time (msec),sent packages,received packages,percent of losses
+google.com,65,71,67,4,4,0
+ya.ru,56,58,56,4,4,0
+vk.com,61,63,62,4,4,0
+bbc.com,1,2,1,4,4,0
+x.com,72,74,72,4,4,0
+wikipedia.org,120,124,121,4,4,0
+grouple.com,89,90,89,4,4,0
+nsu.ru,1,3,1,4,4,0
+github.com,82,99,86,4,4,0
+gmail.com,163,164,163,4,4,0
